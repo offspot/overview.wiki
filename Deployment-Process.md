@@ -22,7 +22,7 @@ Any change to `oci`?
 - Any change to `offspot-config`?
   
   - Release
-  - Update cardshop-manager to use release 
+  - Update cardshop-manager to use release (branch imager: https://github.com/offspot/cardshop/blob/imager/manager/pyproject.toml)
   - **only if affecting** Update image-creator
 
 ## image-creator
