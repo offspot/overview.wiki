@@ -2,7 +2,7 @@
 
 Any change to `offspot_runtime`? 
 
-- release `offspot_config`
+- release `offspot-config`
 - update base-image to use new release
 
 ## base-image
