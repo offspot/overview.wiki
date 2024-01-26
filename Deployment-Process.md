@@ -42,4 +42,3 @@ Any change to cardshop-worker?
 Any change to manager?
 
 - Push
-- Remove Pod on k8s
