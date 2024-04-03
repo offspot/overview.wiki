@@ -40,5 +40,6 @@ Any change to cardshop-worker?
 ## Cardshop-manager
 
 Any change to manager?
+Any new kiwix reader release?
 
 - Push
