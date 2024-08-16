@@ -25,3 +25,5 @@
 
 **Square**
 ![Square logo dark bitmap](https://github.com/offspot/offspot-config/blob/main/src/offspot_config/branding/square-logo-dark.png)
+
+# Preset images
