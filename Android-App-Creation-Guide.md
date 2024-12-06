@@ -1,3 +1,5 @@
+⚠️⚠️⚠️ This is an initial draft with notes. ⚠️⚠️⚠️ 
+
 ## Requirements
 
 We need following information for Android App builder:
