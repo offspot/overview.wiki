@@ -27,3 +27,29 @@ If not already provided, build the package with presentation page and APK (see h
 Then upload both the illustration and the ZIP package to drive.offspot.it
 
 Finally, configure the package in the catalog: make a PR to modify https://github.com/offspot/offspot-config/blob/main/src/offspot_config/catalog.json
+
+Sample good configuration:
+
+```
+    {
+        "ident": "org.ligi.survivalmanual.offspot.kiwix.org",
+        "domain": "org.ligi.survivalmanual",
+        "kind": "files",
+        "title": "Survival Manual",
+        "description": "Downloadable Android APK. Learn how to survive",
+        "languages": [
+            "eng"
+        ],
+        "tags": [
+            "android"
+        ],
+        "icon_url": "https://drive.offspot.it/f-droid/org.ligi.survivalmanual.png",
+        "download_url": "https://drive.offspot.it/f-droid/org.ligi.survivalmanual_428.zip",
+        "download_size": 5528415,
+        "download_checksum": {
+            "algo": "md5",
+            "value": "620510a857da1655b931081c2f85e33a"
+        },
+        "via": "zip"
+    }
+```
