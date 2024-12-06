@@ -1,4 +1,4 @@
-⚠️⚠️⚠️ This is an initial draft with notes. ⚠️⚠️⚠️ 
+⚠️⚠️⚠️ This is an initial draft. ⚠️⚠️⚠️ 
 
 ## Requirements
 
@@ -19,6 +19,8 @@ We also need presentation information:
 - or **at least** a presentation text, unlimited length and paragraphs (usually it is hard for the customer to provide, in which case we will reuse a "default" layout)
 
 Sample package containing the presentation page and APK: https://drive.offspot.it/f-droid/org.ligi.survivalmanual_428.zip
+
+Note that if you want to support multiple language, we will have to create one package per language so that the app is properly listed in all languages in the imager service and the hotspot. Consequence is that we need the title, description and presentation in all languages obviously.
 
 ## Configuration
 
