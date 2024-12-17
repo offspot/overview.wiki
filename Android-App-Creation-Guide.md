@@ -24,7 +24,22 @@ Note that if you want to support multiple language, we will have to create one p
 
 ## Configuration
 
-If not already provided, build the package with presentation page and APK (see https://drive.offspot.it/f-droid/org.ligi.survivalmanual_428.zip as an example).
+If not already provided, build the package with presentation page and APK (see https://drive.offspot.it/f-droid/org.ligi.survivalmanual_428.zip as an example). Beware that the structure must be without wrapping folder (i.e. with `index.html` at the root), and without hidden files. Typical command to use (from inside the folder where the files are present): `zip -r ../af_and_rica_ar.zip ./* -x '**/.*' -x '**/__MACOSX'`. You can check zip content with `unzip -l af_and_rica_ar.zip`.
+
+```
+Archive:  af_and_rica_ar.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  12-06-2024 08:26   assets/
+    16367  12-06-2024 08:22   assets/icon.png
+    27558  01-10-2024 12:37   assets/main.css
+    32652  01-10-2024 12:34   assets/roboto.ttf
+        0  12-16-2024 14:27   download/
+ 46429593  12-16-2024 14:05   download/com.AfRica.DCX_1.0.0.apk
+     1714  12-16-2024 14:33   index.html
+---------                     -------
+ 46507884                     7 files
+```
 
 Then upload both the illustration and the ZIP package to drive.offspot.it
 
