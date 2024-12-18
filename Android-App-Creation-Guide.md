@@ -53,7 +53,7 @@ Archive:  af_and_rica_ar.zip
 
 Then upload both the illustration and the ZIP package to drive.offspot.it
 
-Finally, configure the package in the catalog: make a PR to modify https://github.com/offspot/offspot-config/blob/main/src/offspot_config/catalog.json
+Finally, configure the package in the catalog: make a PR to modify https://github.com/offspot/offspot-config/blob/main/src/offspot_config/catalog.json (do not forget to update the CHANGELOG as well).
 
 Sample good configuration:
 
