@@ -24,7 +24,17 @@ Note that if you want to support multiple language, we will have to create one p
 
 ## Configuration
 
-If not already provided, build the package with presentation page and APK (see https://drive.offspot.it/f-droid/org.ligi.survivalmanual_428.zip as an example). Beware that the structure must be without wrapping folder (i.e. with `index.html` at the root), and without hidden files. Typical command to use (from inside the folder where the files are present): `zip -r ../af_and_rica_ar.zip ./* -x '**/.*' -x '**/__MACOSX'`. You can check zip content with `unzip -l af_and_rica_ar.zip`.
+If not already provided, build the package with presentation page and APK (see https://drive.offspot.it/f-droid/org.ligi.survivalmanual_428.zip as an example).
+
+Beware that the structure must be without wrapping folder (i.e. with `index.html` at the root), and without hidden files. The ZIP file should not be compressed.
+
+Typical command to use (from inside the folder where the files are present):
+
+```sh
+zip -0 -r ../af_and_rica_ar.zip ./* -x '**/.*' -x '**/__MACOSX'
+```
+
+You can check zip content with `unzip -l af_and_rica_ar.zip`
 
 ```
 Archive:  af_and_rica_ar.zip
