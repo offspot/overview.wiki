@@ -22,7 +22,7 @@ Any change to `oci`?
 - Any change to `offspot-config`?
   
   - Release
-  - Update cardshop-manager to use release (branch imager: https://github.com/offspot/cardshop/blob/imager/manager/pyproject.toml)
+  - Update cardshop-manager to use release
   - **only if affecting** Update image-creator
 
 ## image-creator
@@ -42,4 +42,11 @@ Any change to cardshop-worker?
 Any change to manager?
 Any new kiwix reader release?
 
+- Update CHANGELOG
+- Update version in `manager/manager/__about__.py`
+- Tag
 - Push
+
+## Overview
+
+- Create a new release (create according tag directly on Github). Reuse previous release description as template
